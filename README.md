@@ -1,6 +1,6 @@
-# ios-5-step bundle
+# ios-5-step
 
-The `ios-5-step` skill plus the upstream skills it draws on, kept in one place.
+A Claude Code skill that runs the 5-step order on an iOS/SwiftUI app.
 
 ## Main rule: the 5-step order
 
@@ -21,9 +21,9 @@ Never polish, speed up or automate something that should not exist.
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | EGM review (egm, egm-zoom-out) |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | gstack iOS QA and review skills |
 
-## Sync
+## Install
 
-`.github/workflows/sync-upstreams.yml` runs weekly and on manual dispatch.
-For each upstream whose head moved since the sha in `upstream/shas.json`, it
-copies every folder that holds a `SKILL.md` into `upstream/<repo>/` and opens a
-pull request. It never merges; review and merge by hand.
+```bash
+git clone https://github.com/dudedesi12/ios-5-step
+cp -R ios-5-step/ios-5-step ~/.claude/skills/
+```
