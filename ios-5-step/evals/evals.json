@@ -1,0 +1,1 @@
+{"skill_name":"ios-5-step","evals":[{"id":1,"prompt":"my tips app feels bloated, clean it up and get it ready to ship","expected_output":"Candidate delete list with evidence, no edits without approval, LegacyBill not marked unused, people=0 bug found","files":["fixture/App.swift"]}]}
